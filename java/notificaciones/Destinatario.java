@@ -31,4 +31,10 @@ public class Destinatario {
 
     public String getTokenDispositivo() { return tokenDispositivo; }
     public void setTokenDispositivo(String token) { this.tokenDispositivo = token; }
+
+    @Override
+    public String toString() {
+        return "Destinatario{id='" + id + "', nombre='" + nombreCompleto
+             + "', correo='" + correoElectronico + "', celular='" + numeroCelular + "'}";
+    }
 }

@@ -43,4 +43,11 @@ public class ConfirmacionInscripcionEvento extends Notificacion {
              + " ha sido confirmada. Fecha: " + fechaEvento
              + ". Lugar: " + lugar;
     }
+
+    @Override
+    public String toString() {
+        return "ConfirmacionInscripcionEvento{codigo='" + getCodigo()
+             + "', evento='" + nombreEvento
+             + "', lugar='" + lugar + "', estado=" + getEstado() + "}";
+    }
 }

@@ -43,4 +43,10 @@ public class CanalAppMovil implements CanalNotificacion {
 
     @Override
     public String getTipoCanal() { return "APP_MOVIL"; }
+
+    @Override
+    public String toString() {
+        return "CanalAppMovil{app='" + nombreAplicacion
+             + "', prioridad='" + prioridad + "', icono='" + icono + "'}";
+    }
 }

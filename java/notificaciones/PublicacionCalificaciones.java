@@ -40,4 +40,11 @@ public class PublicacionCalificaciones extends Notificacion {
              + ", se han publicado sus calificaciones del curso " + curso
              + " (" + periodoAcademico + "). Nota final: " + notaFinal;
     }
+
+    @Override
+    public String toString() {
+        return "PublicacionCalificaciones{codigo='" + getCodigo()
+             + "', curso='" + curso + "', periodo='" + periodoAcademico
+             + "', nota=" + notaFinal + ", estado=" + getEstado() + "}";
+    }
 }

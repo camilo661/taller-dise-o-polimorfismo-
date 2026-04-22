@@ -43,4 +43,10 @@ public class CanalCorreoElectronico implements CanalNotificacion {
 
     @Override
     public String getTipoCanal() { return "CORREO_ELECTRONICO"; }
+
+    @Override
+    public String toString() {
+        return "CanalCorreoElectronico{servidor='" + servidorSMTP
+             + "', puerto=" + puerto + ", remitente='" + remitente + "'}";
+    }
 }

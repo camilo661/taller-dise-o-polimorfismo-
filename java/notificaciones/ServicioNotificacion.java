@@ -45,4 +45,10 @@ public class ServicioNotificacion {
     public List<Notificacion> getNotificaciones() {
         return notificaciones;
     }
+
+    @Override
+    public String toString() {
+        return "ServicioNotificacion{canales=" + canalesDisponibles.size()
+             + ", notificaciones=" + notificaciones.size() + "}";
+    }
 }

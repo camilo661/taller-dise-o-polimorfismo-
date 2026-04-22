@@ -43,4 +43,12 @@ public class RecordatorioPagoMatricula extends Notificacion {
              + ". Referencia: " + referenciaPago
              + ". Fecha limite: " + fechaLimitePago;
     }
+
+    @Override
+    public String toString() {
+        return "RecordatorioPagoMatricula{codigo='" + getCodigo()
+             + "', monto=" + montoPendiente
+             + ", referencia='" + referenciaPago
+             + "', estado=" + getEstado() + "}";
+    }
 }

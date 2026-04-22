@@ -47,4 +47,11 @@ public class CanalSMS implements CanalNotificacion {
 
     @Override
     public String getTipoCanal() { return "SMS"; }
+
+    @Override
+    public String toString() {
+        return "CanalSMS{proveedor='" + proveedor
+             + "', origen='" + numeroOrigen
+             + "', limiteCaracteres=" + limiteCaracteres + "}";
+    }
 }

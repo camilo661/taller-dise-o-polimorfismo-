@@ -43,4 +43,11 @@ public class AvisoCancelacionClase extends Notificacion {
              + " del " + fechaClase + " ha sido cancelada."
              + " Motivo: " + motivo;
     }
+
+    @Override
+    public String toString() {
+        return "AvisoCancelacionClase{codigo='" + getCodigo()
+             + "', asignatura='" + asignatura
+             + "', motivo='" + motivo + "', estado=" + getEstado() + "}";
+    }
 }

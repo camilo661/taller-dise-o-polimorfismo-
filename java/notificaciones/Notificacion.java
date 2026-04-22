@@ -32,4 +32,11 @@ public abstract class Notificacion {
     public void setDestinatario(Destinatario destinatario) { this.destinatario = destinatario; }
 
     protected abstract String construirMensaje();
+
+    @Override
+    public String toString() {
+        return "Notificacion{codigo='" + codigo + "', tipo=" + getClass().getSimpleName()
+             + ", estado=" + estado + ", destinatario=" + destinatario
+             + ", fechaEnvio=" + fechaEnvio + "}";
+    }
 }
